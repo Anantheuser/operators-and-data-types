@@ -8,7 +8,8 @@ print("Third number:", c)
 
 temp = a
 a = b
-b = c   
+b = c 
+c = a
 
 print("After swapping:")
 print("First number:", a)
